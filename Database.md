@@ -2,7 +2,7 @@
 
 ### Script
 
-- [Script SQL](docs/PortfolioScript.sql)
+- [Script SQL](https://github.com/mgmaxi/Portfolio-Front-End/blob/main/docs/PortfolioScript.sql)
 
 ### Entity Relationship Diagram
 - [Entity Relationship Diagram](https://github.com/mgmaxi/Portfolio-Front-End/blob/main/docs/images/PortfolioERD.jpg)
