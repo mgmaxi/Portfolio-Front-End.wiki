@@ -13,8 +13,8 @@
 
 ### Logical schema
 
-- [Logical schema .mwb](docs/PortfolioLS.mwb)
-- [Logical schema image](docs/images/PortfolioLSjpg)
+- [Logical schema MWB file](docs/PortfolioLS.mwb)
+- [Logical schema](docs/images/PortfolioLS.jpg)
 
 <p align="center">
 <img src="docs/images/PortfolioLS.jpg" width="850" height="550" >
